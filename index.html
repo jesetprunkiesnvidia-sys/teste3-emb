@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucca Cafés Especiais • Sistema Visual 2026</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<div class="custom-cursor"></div>
+    <!-- CABEÇALHO FIXO -->
+    <header class="lucca-header cascade-item">
+        <div class="lucca-header-inner">
+            <div>
+                <a href="#" class="lucca-logo">LUCCA CAFÉS ESPECIAIS</a>
+                <div class="lucca-subtitle"></div>
+            </div>
+            <div style="display: flex; align-items: center; gap: 1.5rem;">
+                <div style="font-size: 0.8rem; color: var(--cinza-claro);">
+                     <strong style="color: var(--laranja-lucca);">Novo Sistema Visual</strong> | Encontre seu sabor em segundos
+                </div>
+                <!-- CONTROLE DE TEMA INTEGRADO -->
+                <div class="theme-toggle-container">
+                    <span class="theme-toggle-label">
+                        <span class="sun">Modo Claro</span>
+                        <span class="moon">Modo Escuro</span>
+                    </span>
+                    <button class="theme-toggle" id="themeToggle" title="Alternar tema claro/escuro">
+                        <span class="theme-toggle-slider">
+                            <i class="fas fa-sun"></i>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <!-- SEÇÃO 1 - CARRUSEL 3D APENAS COM IMAGENS EM LOOPING -->
+    <!-- SEÇÃO 1 - CARRUSEL 3D COM WRAPPER PARA EFEITO REVERSO -->
+<section class="loop-images" id="section1">
+    
+    <!-- O WRAPPER QUE VAI DIMINUIR -->
+    <div class="hero-wrapper" id="heroShrinkTarget">
+        
+        <!-- MARQUEE (Texto correndo) -->
+        <div class="marquee-container">
+            <div class="marquee-content">
+               NOVO NOVO NOVO NOVO NOVO NOVO NOVO NOVO
+            </div>
+        </div>
+
+        <!-- CARRUSEL 3D -->
+        <div class="carousel-3d-container">
+            <div class="carousel-3d-wrapper">
+                <div class="carousel-3d-track">
+                    <!-- Item 1 -->
+                    <div class="carousel-3d-item" data-index="0">
+                        <div class="carousel-3d-card">
+                            <img src="https://i.imgur.com/uKDPOLk.jpeg" alt="Achocolatado & Nozes">
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="carousel-3d-item" data-index="1">
+                        <div class="carousel-3d-card">
+                            <img src="https://i.imgur.com/QxC2yWQ.jpeg" alt="Equilibrado">
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="carousel-3d-item" data-index="2">
+                        <div class="carousel-3d-card">
+                            <img src="https://i.imgur.com/ryjRZG2.jpeg" alt="Frutado & Cítrico">
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="carousel-3d-item" data-index="3">
+                        <div class="carousel-3d-card">
+                            <img src="https://i.imgur.com/g9RKcqQ.jpeg" alt="Fermentação Avançada">
+                        </div>
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="carousel-3d-item" data-index="4">
+                        <div class="carousel-3d-card">
+                            <img src="https://i.imgur.com/N9ZDT6R.jpeg" alt="Fermentado & Floral">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Navegação -->
+            <div class="carousel-3d-nav-minimal">
+                <button class="carousel-3d-prev-minimal" aria-label="Anterior">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-3d-next-minimal" aria-label="Próximo">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <!-- Indicadores -->
+            <div class="carousel-floating-indicators">
+                <span class="floating-indicator active" data-index="0"></span>
+                <span class="floating-indicator" data-index="1"></span>
+                <span class="floating-indicator" data-index="2"></span>
+                <span class="floating-indicator" data-index="3"></span>
+                <span class="floating-indicator" data-index="4"></span>
+            </div>
+        </div> 
+
+    </div> <!-- Fim do hero-wrapper -->
+</section>
+    
+    <!-- SEÇÃO 2 - VÍDEO ESTÁTICO -->
+    <section class="section2 cascade-item" id="section2">
+        <div class="video-container">
+            <!-- Container do YouTube com botão de play -->
+            <div class="youtube-container" data-video-id="85UJ8Rvfj9g">
+                <!-- Thumbnail (será substituída pelo iframe) -->
+                <div class="youtube-thumbnail">
+                    <img src="" alt="Vídeo Lucca" class="thumbnail-image">
+                    <button class="youtube-play-button">
+                        <i class="fas fa-play"></i>
+                    </button>
+                </div>
+                <!-- O iframe será injetado aqui -->
+                <div class="youtube-iframe-container"></div>
+            </div>
+            <div class="video-shadow"></div>
+        </div>
+    </section>
+    
+    <!-- SEÇÃO 3 - NOVAS EMBALAGENS -->
+    <section class="section3">
+        <div class="container">
+            <div class="section-header cascade-item">
+                <span class="section-kicker">Nova Coleção</span>
+                <h2 class="section-headline">Cinco Sabores, Cinco Experiências</h2>
+                <p class="section-subhead">
+                    Encontre exatamente o que seu paladar busca: do frutado vibrante ao achocolatado encorpado.
+                </p><p class="paladar-subtext">
+  Clique no botão para abrir a comparação de perfis e encontrar o seu paladar.
+</p>
+            </div>
+            
+            <div class="packaging-grid">
+                <!-- EMBALAGEM 1 - FRUTADO & CÍTRICO -->
+                <div class="packaging-card cascade-item" style="transition-delay: 0.1s">
+                    <div class="packaging-img">
+                        <img src="https://i.imgur.com/ryjRZG2.jpeg" alt="Frutado & Cítrico">
+                    </div>
+                    <div class="packaging-content">
+                        <span class="packaging-number">01 • O Vibrante</span>
+                        <h3 class="packaging-title">Frutado & Cítrico</h3>
+                        <p class="packaging-desc">
+                            Para quem ama acidez brilhante e notas de frutas. Perfeito para começar o dia com energia.
+                        </p>
+                        <div class="packaging-features">
+                            <span>Morango</span>
+                            <span>Limão</span>
+                            <span>Pêssego</span>
+                        </div>
+                        <a href="https://luccacafes.com.br/frutado-citrico" target="_blank" class="packaging-button">
+                            Ver Detalhes do Sabor <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- EMBALAGEM 2 - FERMENTADO & FLORAL -->
+                <div class="packaging-card cascade-item" style="transition-delay: 0.2s">
+                    <div class="packaging-img">
+                        <img src="https://i.imgur.com/N9ZDT6R.jpeg" alt="Fermentado & Floral">
+                    </div>
+                    <div class="packaging-content">
+                        <span class="packaging-number">02 • O Complexo</span>
+                        <h3 class="packaging-title">Fermentado & Floral</h3>
+                        <p class="packaging-desc">
+                            Para quem busca aromas exóticos e camadas de sabor que evoluem na xícara.
+                        </p>
+                        <div class="packaging-features">
+                            <span>Jasmim</span>
+                            <span>Vinho</span>
+                            <span>Mel</span>
+                        </div>
+                        <a href="https://luccacafes.com.br/fermentado-floral" target="_blank" class="packaging-button">
+                            Ver Detalhes do Sabor <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- EMBALAGEM 3 - ACHOCOLATADO & NOZES -->
+                <div class="packaging-card cascade-item" style="transition-delay: 0.3s">
+                    <div class="packaging-img">
+                        <img src="https://i.imgur.com/uKDPOLk.jpeg" alt="Achocolatado & Nozes">
+                    </div>
+                    <div class="packaging-content">
+                        <span class="packaging-number">03 • O Encorpado</span>
+                        <h3 class="packaging-title">Achocolatado & Nozes</h3>
+                        <p class="packaging-desc">
+                            Para quem prefere corpo aveludado e notas de chocolate. Ideal para espresso e dias frios.
+                        </p>
+                        <div class="packaging-features">
+                            <span>Chocolate</span>
+                            <span>Avelã</span>
+                            <span>Caramelo</span>
+                        </div>
+                        <a href="https://luccacafes.com.br/achocolatado-nozes" target="_blank" class="packaging-button">
+                            Ver Detalhes do Sabor <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- EMBALAGEM 4 - EQUILIBRADO -->
+                <div class="packaging-card cascade-item" style="transition-delay: 0.4s">
+                    <div class="packaging-img">
+                        <img src="https://i.imgur.com/QxC2yWQ.jpeg" alt="Equilibrado">
+                    </div>
+                    <div class="packaging-content">
+                        <span class="packaging-number">04 • O Versátil</span>
+                        <h3 class="packaging-title">Equilibrio Perfeito</h3>
+                        <p class="packaging-desc">
+                            Combinação harmônica de frutado, cítrico e achocolatado. Nosso café para todos os momentos.
+                        </p>
+                        <div class="packaging-features">
+                            <span>Caramelo</span>
+                            <span>Frutas Amarelas</span>
+                            <span>Final Suave</span>
+                        </div>
+                        <a href="https://luccacafes.com.br/equilibrado" target="_blank" class="packaging-button">
+                            Ver Detalhes do Sabor <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- EMBALAGEM 5 - FERMENTAÇÃO AVANÇADA -->
+                <div class="packaging-card cascade-item" style="transition-delay: 0.5s">
+                    <div class="packaging-img">
+                        <img src="https://i.imgur.com/g9RKcqQ.jpeg" alt="Fermentação Avançada">
+                    </div>
+                    <div class="packaging-content">
+                        <span class="packaging-number">05 • O Experimental</span>
+                        <h3 class="packaging-title">Fermentação Avançada</h3>
+                        <p class="packaging-desc">
+                            Lotes onde a fermentação é levada ao limite. Para quem busca o inesperado.
+                        </p>
+                        <div class="packaging-features">
+                            <span>Rum</span>
+                            <span>Frutas Tropicais</span>
+                            <span>Fermentado Intenso</span>
+                        </div>
+                        <a href="https://luccacafes.com.br/fermentacao-avancada" target="_blank" class="packaging-button">
+                            Ver Detalhes do Sabor <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+           
+            
+            <!-- NOTA SOBRE OS BOTÕES -->
+            <div style="text-align: center; margin-top: 4rem;" class="cascade-item">
+                <p style="color: var(--cinza-claro); font-size: 0.85rem; max-width: 600px; margin: 0 auto;">
+                    <i class="fas fa-check-circle" style="color: var(--laranja-lucca); margin-right: 6px;"></i>
+                    Cada embalagem mostra claramente: frutado, cítrico, fermentado, achocolatado ou floral
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- SEÇÃO: COMPARAÇÃO EXPANDÍVEL -->
+    <section class="section-compare">
+        <div class="container">
+            <div class="compare-header cascade-item" id="compareHeader">
+                <div class="section-header">
+                    <span class="section-kicker">Guia Rápido</span>
+                    <h2 class="section-headline" style="font-size: 2.5rem;">Escolha pelo Seu Paladar</h2>
+                    <p class="section-subhead">
+                        Clique para expandir e descobrir qual café combina com seu gosto
+                    </p>
+                </div>
+            </div>
+            
+            <div class="compare-content" id="compareContent">
+                <div class="compare-grid">
+                    <div class="compare-item cascade-item">
+                        <h4>Prefere Café com Corpo?</h4>
+                        <p>• Escolha <strong>Achocolatado & Nozes</strong></p>
+                        <p>• Ideal para espresso e cappuccino</p>
+                        <p>• Notas: chocolate, caramelo, avelã</p>
+                    </div>
+                    
+                    <div class="compare-item cascade-item" style="transition-delay: 0.1s">
+                        <h4>Prefere Café com Acidez?</h4>
+                        <p>• Escolha <strong>Frutado & Cítrico</strong></p>
+                        <p>• Ideal para filtrado e cold brew</p>
+                        <p>• Notas: limão, morango, pêssego</p>
+                    </div>
+                    
+                    <div class="compare-item cascade-item" style="transition-delay: 0.2s">
+                        <h4>Gosta de Sabores Complexos?</h4>
+                        <p>• Escolha <strong>Fermentado & Floral</strong></p>
+                        <p>• Ideal para momentos de degustação</p>
+                        <p>• Notas: jasmim, vinho, mel</p>
+                    </div>
+                    
+                    <div class="compare-item cascade-item" style="transition-delay: 0.3s">
+                        <h4>Quer Versatilidade?</h4>
+                        <p>• Escolha <strong>Equilibrado</strong></p>
+                        <p>• Funciona bem em qualquer método</p>
+                        <p>• Notas: caramelo, frutas amarelas, final suave</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- SEÇÃO 4 - DETALHES TÉCNICOS -->
+    <section class="section4">
+        <div class="container">
+            <div class="details-grid">
+                <div class="details-content cascade-item">
+                    <span class="section-kicker">Tecnologia</span>
+                    <h3>Por que essa embalagem importa?</h3>
+                    <p>
+                        Porque mantém o frutado vibrante, o floral delicado, o achocolatado intenso. 
+                        Tecnologia que preserva o que importa: o sabor.
+                    </p>
+                    
+                    <ul class="details-list">
+                        <li><strong>Válvula unidirecional:</strong> libera CO₂ sem oxidar os aromas frutados</li>
+                        <li><strong>Barreira total UV:</strong> protege notas florais delicadas</li>
+                        <li><strong>Papel FSC premium:</strong> toque que complementa a experiência</li>
+                        <li><strong>Selagem hermética:</strong> mantém a fermentação estável até a abertura</li>
+                    </ul>
+                </div>
+                
+                <div class="details-content cascade-item" style="transition-delay: 0.2s">
+                    <span class="section-kicker">Sustentabilidade</span>
+                    <h3>Belo por fora, consciente por dentro</h3>
+                    <p>
+                        Materiais recicláveis, tintas vegetais e papel de origem responsável. 
+                        Bom para seu paladar, melhor para o planeta.
+                    </p>
+                    
+                    <ul class="details-list">
+                        <li><strong>Papel FSC:</strong> proveniência documentada</li>
+                        <li><strong>Tintas Vegetais:</strong> decomposição natural</li>
+                        <li><strong>Redução de plástico:</strong> 40% menos que embalagens convencionais</li>
+                        <li><strong>Programa de reciclagem:</strong> ciclo completo de vida</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="orange-line"></div>
+            
+            <div style="text-align: center; margin-top: 4rem;" class="cascade-item">
+                <p style="color: var(--cor-texto-secundaria); font-size: 1.1rem; max-width: 800px; margin: 0 auto;">
+                    "Uma boa embalagem não esconde o café – ela o apresenta."
+                    <br><span style="font-size: 0.9rem; color: var(--laranja-lucca); margin-top: 0.5rem; display: block;">
+                        — Lucca, Diretora de Experiência
+                    </span>
+                </p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- SEÇÃO 5 - CTA FINAL COM GIF DE FUNDO -->
+   <!-- SEÇÃO 5 - CTA COM GIF QUE CRESCE -->
+<section class="section5" id="section5">
+    
+    <!-- O Wrapper do GIF que vai crescer -->
+    <div class="bg-grow-wrapper" id="gifGrowTarget">
+        <!-- O GIF de fundo -->
+        <div class="bg-gif-image"></div>
+        <!-- Overlay escuro para o texto ficar legível -->
+        <div class="bg-overlay"></div>
+    </div>
+
+    <!-- Conteúdo (Texto e Botão) - Fica por cima -->
+    <div class="cta-container cascade-item">
+        <span class="section-kicker" style="color: var(--laranja-lucca);">Pré-venda Exclusiva</span>
+        <h2 class="cta-headline">Garanta seu Perfil Preferido</h2>
+        <p class="cta-text">
+            Escolha entre frutado, cítrico, fermentado, achocolatado ou floral. 
+            Membros da comunidade recebem primeiro.
+        </p>
+        <a href="#reserva" class="cta-button">ESCOLHER MEU CAFÉ</a>
+    </div>
+
+</section><!-- ... Resto do site ... -->
+
+<!-- BOTÃO DEVE ESTAR AQUI, FORA DE TUDO -->
+<div class="smart-nav-button" id="smartNavButton">
+    <i class="fas fa-chevron-down nav-arrow" id="navArrow"></i>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+    <script src="script.js"></script>
+</body>
+</html>
